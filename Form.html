@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Form</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #823a8a, #1cc88a);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        form{
+            background:rgb(93, 60, 137),rgb(206, 46, 46);
+            padding:30px;
+            width:100%;
+            max-width:400px;
+            border-radius:10px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        label{
+            font-weight:bold;
+            display:block;
+            margin-bottom:5px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin-bottom:15px;
+            border-radius:5px;
+            border:1px solid #ccc;
+            font-size:14px;
+        }
+
+        input:focus{
+            outline:none;
+            border-color:#4e73df;
+        }
+
+        input[type="submit"]{
+            background:#4e73df;
+            color:white;
+            border:none;
+            cursor:pointer;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        input[type="submit"]:hover{
+            background:#2e59d9;
+        }
+
+        p{
+            color:red;
+            font-size:13px;
+            margin-bottom:5px;
+        }
+
+        /* Responsive */
+        @media(max-width:500px){
+            form{
+                padding:20px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+          
+    <form>
+        <h2>Registration Form</h2>
+
+        <p id="errname"></p>
+        <label>Enter Name</label>
+        <input type="text" id="name">
+
+        <p id="errnum"></p>
+        <label>Enter Number</label>
+        <input type="text" id="num">
+
+        <p id="erremail"></p>
+        <label>Enter Email</label>
+        <input type="text" id="email">
+
+        <p id="errpass"></p>
+        <label>Enter Password</label>
+        <input type="password" id="pass">
+
+        <p id="errcpass"></p>
+        <label>Enter Confirm Password</label>
+        <input type="password" id="cpass">
+
+        <input type="submit" onclick="return FormValid()">
+    </form>       
+
+    <script src="Form.js"></script>
+    
+</body>
+</html>git remote add origin https://github.com/khanaurangjeb045-cell/pro_project.git
